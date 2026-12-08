@@ -45,7 +45,7 @@ function renderArchive(){
     meta.append(date,time);link.append(copy,meta);item.append(link);list.append(item);
   });
   results.replaceChildren(fragment);
-  document.querySelector('#archive-status').textContent=matches.length===archiveKeys.length&&!query&&selectedCategory==='all'?'Todo el fondo. Sin omisiones deliberadas.':matches.length+' '+(matches.length===1?'asunto encontrado.':'asuntos encontrados.');
+  document.querySelector('#archive-status').textContent=matches.length===archiveKeys.length&&!query&&selectedCategory==='all'?(archiveKeys.length?'Todo el fondo. Sin omisiones deliberadas.':'Todavía no hay asuntos publicados.'):matches.length+' '+(matches.length===1?'asunto encontrado.':'asuntos encontrados.');
   document.querySelector('#archive-empty').hidden=matches.length!==0;
   resetButton.hidden=!query&&selectedCategory==='all';
   filterButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.category===selectedCategory)));
