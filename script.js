@@ -17,7 +17,7 @@ const articles = {
 };
 const articleDetails = {
   "el-proximo-sueldo-invita": {
-    "number": "004",
+    "number": "000",
     "date": "2026-12-08",
     "label": "8 DIC 2026",
     "dek": "Hay meses que se gastan antes de empezar. Basta con una cena, otra ronda y la tranquilidad de que ese problema lo tendrá una persona que todavía no eres.",
