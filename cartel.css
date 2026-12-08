@@ -72,3 +72,13 @@ a.read:hover{background:var(--orange)}
   .section-heading h2{font-size:28px}
 }
 
+/* Ajustes de lectura y equilibrio para la portada y el artículo. */
+.masthead{text-align:center}
+.lead h1,.article-heading h1{text-wrap:balance}
+.lead .dek,.article-dek{text-wrap:pretty}
+.lead figure figcaption{font-size:12px;line-height:1.55}
+.article-body .article-photo-inline figcaption{font-size:14px;line-height:1.55}
+@media(max-width:760px){
+  .lead .photo-button img{height:auto;aspect-ratio:auto}
+}
+
