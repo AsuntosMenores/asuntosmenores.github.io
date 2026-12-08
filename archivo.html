@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2efe5">
+  <meta name="description" content="El archivo de ASUNTOS MENORES: objetos, costumbres y observaciones, debidamente ordenados para cuando tengas un rato.">
+  <title>Archivo de asuntos — ASUNTOS MENORES</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lectura.css">
+  <link rel="stylesheet" href="archivo.css">
+  <link rel="stylesheet" href="costa.css">
+  <link rel="stylesheet" href="cartel.css">
+  <script src="script.js" defer></script>
+  <script src="archivo.js" defer></script>
+</head>
+<body class="archive-page">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="page">
+    <header class="reading-header">
+      <a class="reading-brand" href="./" aria-label="Asuntos Menores, portada">ASUNTOS MENORES<span>.</span></a>
+      <p>Observaciones sobre casi nada.</p>
+      <nav aria-label="Principal"><a href="./">Portada</a><a href="archivo.html" aria-current="page">Archivo de asuntos</a><a href="informacion.html">Información innecesaria</a></nav>
+    </header>
+    <main id="contenido">
+      <section class="archive-intro" aria-labelledby="archive-title">
+        <div><p class="archive-kicker">EL FONDO DOCUMENTAL</p><h1 id="archive-title">Archivo<br>de asuntos<span>.</span></h1></div>
+        <div class="archive-intro-note"><span class="archive-star" aria-hidden="true">✳</span><p>Todo lo que nos ha parecido<br>merecer unas líneas.</p><p class="archive-intro-small">Objetos, costumbres y observaciones.<br>Repensados a deshoras.</p></div>
+      </section>
+      <section class="archive-catalogue" aria-label="Consultar el archivo">
+        <div class="archive-topline"><p id="archive-total">ASUNTOS DEBIDAMENTE ARCHIVADOS</p><span>2026 — EN ADELANTE, YA VEREMOS.</span></div>
+        <div class="archive-controls">
+          <div class="search-field"><label for="archive-search">Buscar entre los asuntos</label><div class="search-input"><input type="search" id="archive-search" placeholder="Una silla, un domingo, casi nada…" autocomplete="off"><span aria-hidden="true">⌕</span></div></div>
+          <div class="sort-field"><label for="archive-sort">Orden del archivo</label><div class="sort-select"><select id="archive-sort"><option value="newest">Lo más reciente primero</option><option value="oldest">Lo más antiguo primero</option></select></div></div>
+        </div>
+        <div class="archive-filters" role="group" aria-label="Filtrar por tema"><button type="button" data-category="all" aria-pressed="true">Todos los asuntos</button><button type="button" data-category="VIDA COTIDIANA" aria-pressed="false">Vida cotidiana</button><button type="button" data-category="OBJETOS" aria-pressed="false">Objetos</button><button type="button" data-category="COSTUMBRES" aria-pressed="false">Costumbres</button><button type="button" data-category="OBSERVACIONES" aria-pressed="false">Observaciones</button></div>
+        <div class="archive-resultline"><p id="archive-status" role="status" aria-live="polite" aria-atomic="true"></p><button id="archive-reset" type="button" hidden>Quitar filtros</button></div>
+        <div id="archive-results"></div>
+        <div class="archive-empty" id="archive-empty" hidden><span aria-hidden="true">✳</span><h2>De este asunto no consta nada.</h2><p>Prueba con otras palabras o quita los filtros.<br>El archivo es pequeño. La vida, por suerte, no.</p></div>
+        <noscript><p>Activa JavaScript para consultar y filtrar los textos de esta maqueta.</p></noscript>
+      </section>
+      <div class="archive-colophon"><span>NOTA DEL ARCHIVERO</span><p>Ordenados por fecha. Las dudas no han aceptado otro criterio.</p><span aria-hidden="true">✳</span></div>
+    </main>
+    <footer><a class="footer-brand" href="./">ASUNTOS MENORES.</a><span>HECHO SIN PRISA. LEÍDO CUANDO SE PUEDA.</span><span class="demo">Maqueta · textos de muestra</span></footer>
+  </div>
+</body>
+</html>
+
+
+

@@ -1,0 +1,74 @@
+/* A more assertive, sun-baked city-poster layer. */
+:root{--sunset:#d56836;--orange:#ab3e20}
+.masthead{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:400;font-size:clamp(72px,10.9vw,174px);line-height:1.04;letter-spacing:0;background:var(--ink);color:var(--paper);border:0;padding:17px 20px 24px;text-shadow:3px 3px 0 var(--orange)}
+.masthead-dot{color:var(--sunset);text-shadow:none}
+.edition{font-family:'Courier New',monospace;font-weight:bold}
+.navline{border-top:0;border-bottom:3px solid var(--ink);padding:17px 0}
+.reading-brand{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:400;font-size:34px!important;letter-spacing:.2px;background:var(--ink);color:var(--paper);padding:8px 13px 10px;text-shadow:1.5px 1.5px 0 var(--orange)}
+.reading-brand span{color:var(--sunset);text-shadow:none}
+.reading-header{border-bottom:3px solid var(--ink)}
+.reading-header::after,.navline::after{height:4px;width:78px;bottom:-3px;background:var(--sunset)}
+.lead{padding-top:38px;gap:46px}
+.photo-button{border:3px solid var(--ink);box-shadow:7px 7px 0 var(--sunset)}
+.photo-button img,.article-photo img,.coast-panel img{filter:saturate(.75) sepia(.24) contrast(1.12)}
+.lead figure figcaption{margin-top:19px;font-family:'Courier New',monospace;font-weight:bold}
+.lead h1,.article-heading h1,.archive-intro h1,.information-heading h1{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:0;line-height:1.01}
+.lead h1{font-size:clamp(46px,4.7vw,72px);margin-top:25px}
+.issue-number{font-size:13px;border:1px solid var(--ink);box-shadow:2px 2px 0 var(--sunset);padding:5px 8px}
+.article-kicker .issue-number{font-size:13px}
+a.read{display:inline-block;background:var(--ink);color:var(--paper);padding:13px 19px;border:0;box-shadow:4px 4px 0 var(--sunset);font-size:14px}
+a.read:hover{background:var(--orange)}
+.ticker{background:var(--ink);color:var(--paper);border:0;padding:22px 24px;gap:24px}
+.ticker>span:first-child,.ticker .asterisk{color:#eda877}
+.ticker p{font-size:20px}
+.lower aside{background:var(--sunset);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.lower aside .sun{color:var(--ink)}
+.lower aside h2{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:400;font-style:normal;text-transform:uppercase;font-size:39px;letter-spacing:0;line-height:1}
+.section-heading{border-bottom:2px solid var(--ink)}
+.section-heading h2{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.3px;font-size:30px}
+.archive-intro h1{font-size:clamp(80px,9vw,132px);line-height:.95}
+.archive-topline{background:var(--ink);color:var(--paper);border:0;padding:18px 20px}
+.archive-topline>span{color:#ddd9cd}
+.archive-filters button[aria-pressed=true]{box-shadow:3px 3px 0 var(--sunset)}
+.archive-month>h2{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-size:23px;letter-spacing:.3px}
+.archive-item a{padding-top:31px;padding-bottom:31px}
+.article-heading h1{font-size:clamp(55px,7vw,95px);line-height:1.02}
+.article-photo{border-top:3px solid var(--ink)}
+.article-photo img{border:3px solid var(--ink);border-top:0;box-shadow:6px 6px 0 var(--sunset)}
+.article-photo figcaption{margin-top:17px;font-family:'Courier New',monospace}
+.information-heading h1{font-size:clamp(65px,8.2vw,118px);line-height:.95}
+.coast-panel{border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink)}
+.coast-panel figure{border-left:3px solid var(--ink)}
+.coast-message h2{color:var(--paper);text-shadow:3px 3px 0 var(--ink)}
+.coast-panel figcaption{border:2px solid var(--ink);box-shadow:3px 3px 0 var(--sunset)}
+.information-close>a{box-shadow:4px 4px 0 var(--sunset)}
+.footer-brand{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-size:27px;font-weight:400;letter-spacing:.2px}
+@media(min-width:1512px){.masthead{font-size:174px}}
+@media(max-width:1100px){.reading-header{gap:20px}.reading-header nav{margin-left:auto}.lead{gap:28px}.lead h1{font-size:49px}.ticker{flex-wrap:wrap}.ticker .asterisk{margin-left:auto}.information-heading h1{max-width:100%}}
+@media(max-width:760px){
+  .masthead{font-size:10vw;padding:16px 13px 20px;text-shadow:2px 2px 0 var(--orange)}
+  .edition{font-size:10px;line-height:1.4}
+  .navline{padding:16px 0 7px}
+  .reading-brand{font-size:clamp(27px,7.5vw,33px)!important;padding:8px 11px 10px;max-width:100%}
+  .reading-header nav{margin:0}
+  .lead{padding-top:27px;gap:30px}
+  .lead h1{font-size:clamp(40px,12.6vw,51px);line-height:1.03}
+  .photo-button{box-shadow:5px 5px 0 var(--sunset)}
+  .lead .eyebrow>span:first-child{row-gap:12px}
+  .ticker{padding:20px;gap:15px;position:relative}
+  .ticker p{max-width:none;padding-right:10px;font-size:19px}
+  .ticker .asterisk{position:static;margin-left:auto;font-size:30px}
+  .lower{padding-top:34px;gap:33px}
+  .lower aside h2{font-size:39px}
+  .archive-intro h1{font-size:clamp(64px,18vw,82px)}
+  .archive-topline{padding:16px;font-size:11px}
+  .archive-month>h2{font-size:23px;gap:12px}
+  .archive-item a{padding-top:26px;padding-bottom:26px}
+  .article-heading h1{font-size:clamp(43px,12.5vw,57px);line-height:1.04}
+  .information-heading h1{font-size:clamp(44px,13.3vw,67px);line-height:1}
+  .coast-panel{box-shadow:5px 5px 0 var(--ink)}
+  .coast-panel figure{border-left:0;border-top:3px solid var(--ink)}
+  .coast-message h2{font-size:64px;text-shadow:2px 2px 0 var(--ink)}
+  .section-heading h2{font-size:28px}
+}
+
