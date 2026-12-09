@@ -29,8 +29,12 @@ const articleDetails = {
     "imageHeight": 843
   }
 };
+function articleUrl(key){
+  return 'asunto-'+articleDetails[key].number+'-'+key+'.html';
+}
 function renderArticle(){
-  const key=new URLSearchParams(location.search).get('asunto')||'el-proximo-sueldo-invita';
+  const pageKey=document.body.dataset.article;
+  const key=pageKey||new URLSearchParams(location.search).get('asunto')||'el-proximo-sueldo-invita';
   if(!Object.hasOwn(articleDetails,key)){
     document.title='Asunto no encontrado — ASUNTOS MENORES';
     document.querySelector('#article-title').textContent='Este asunto se nos ha traspapelado.';
@@ -41,6 +45,11 @@ function renderArticle(){
     document.querySelector('.reading-layout').hidden=true;
     document.querySelector('.more-reading').hidden=true;
     document.querySelector('.article-end').hidden=true;
+    return;
+  }
+  // Keep shared links working; measure only the destination, once it loads.
+  if(!pageKey){
+    location.replace(articleUrl(key)+location.hash);
     return;
   }
   const article=articles[key],details=articleDetails[key];
@@ -70,7 +79,7 @@ function renderArticle(){
   const related=document.querySelector('#related-articles');
   document.querySelector('.more-reading').hidden=Object.keys(articleDetails).length<2;
   Object.keys(articleDetails).filter(id=>id!==key).slice(0,2).forEach(id=>{
-    const link=document.createElement('a');link.href='articulo.html?asunto='+id;link.className='related-article';
+    const link=document.createElement('a');link.href=articleUrl(id);link.className='related-article';
     const category=document.createElement('span');category.className='related-category';
     const number=document.createElement('strong');number.className='issue-number';number.textContent='ASUNTO '+articleDetails[id].number;
     category.append(number,' '+articles[id].category);

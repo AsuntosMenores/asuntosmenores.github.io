@@ -31,7 +31,7 @@ function renderArchive(){
       section.append(heading,list);fragment.append(section);
     }
     const item=document.createElement('li');item.className='archive-item';
-    const link=document.createElement('a');link.href='articulo.html?asunto='+key;
+    const link=document.createElement('a');link.href=articleUrl(key);
     const copy=document.createElement('div');
     const category=document.createElement('span');category.className='archive-item-category';
     const number=document.createElement('strong');number.className='issue-number';number.textContent='ASUNTO '+details.number;
