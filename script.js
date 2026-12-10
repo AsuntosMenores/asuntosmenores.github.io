@@ -26,7 +26,10 @@ const articles = {
       "¿Y qué le pasa al otro pan? Que siempre quiere subir más. Le cogió el coche a Toretto y acabaron en el espacio. Al principio parecía que bastaba con un puesto mejor. Luego había otro, un poco más arriba. A estas alturas ya no sé si quiere llegar a algún sitio o si le da apuro poner el intermitente.",
       "¿Doce horas de corrillo? Se hacen. Con oficina, reuniones y ese rato de quedarse porque todavía queda gente. Después habrá que encontrar un hueco para contar en casa lo mucho que se está trabajando.",
       "Entiendo la ambición. La vaca flaca llegará y conviene que nos pille con algo en la nevera. Pero, por ir adelantando, tampoco hace falta comerse la vaca entera.",
-      "Yo probaría con un 50 % de trabajo. Aunque, si Darín me preguntara por cuánto vendería la otra mitad, tendría que pensármelo*. Que uno mire la etiqueta de su vida y todavía encuentre algo de carne. El resto, esos ingredientes bio-eco-friendly de amigos, familia y el de seguridad, que es capaz de preguntarme por el Barça incluso cuando gana. Cosas que luego cuesta colocar en el calendario, con lo fácil que ha sido meter otra reunión.",
+      "Yo probaría con un 50 % de trabajo. Aunque, si Darín me preguntara por cuánto vendería la otra mitad, tendría que pensármelo*.",
+      "La vaca flaca justifica trabajar. Lo que no sé es cuánto hay que reservarle para que no acabe comiéndose también lo de los amigos y la familia. Yo miraría la etiqueta de vez en cuando. Por comprobar que todavía queda algo de carne.",
+      "Luego está el de seguridad, que es capaz de preguntarme por el Barça incluso cuando gana. No había contado con él al hacer el reparto. Uno dice «amigos y familia» y parece que ya tiene a todo el mundo colocado, pero a ese señor también me gustaría poder contestarle sin mirar la hora.",
+      "Después habrá que encontrarle un hueco en el calendario, con lo fácil que ha sido meter otra reunión.",
       "Aunque también tiene su comodidad ser el agua con gas. Mirar los dos panes, poner cara de tenerlo bastante claro y no tener que explicar demasiado hacia dónde va uno.",
       "De momento sigo rebuscando en los bolsillos. Al ticket todavía se le distingue el total."
     ]
@@ -57,6 +60,7 @@ const articleDetails = {
     "imageWidth": 1344,
     "imageHeight": 756,
     "imageAfterParagraph": 1,
+    "authorNoteAfterParagraph": 11,
     "authorNote": "* Nota del autor: para quien todavía no haya visto Nueve reinas, como yo hasta el sábado, de ahí vienen el título y el guiño a Darín."
   }
 };
@@ -111,6 +115,9 @@ function renderArticle(){
   if(details.authorNote){
     const note=document.createElement('p'),em=document.createElement('em');
     em.textContent=details.authorNote;note.className='author-note';note.append(em);body.append(note);
+    if(Number.isInteger(details.authorNoteAfterParagraph)){
+      body.querySelectorAll(':scope > p:not(.author-note)')[details.authorNoteAfterParagraph]?.after(note);
+    }
   }
   const related=document.querySelector('#related-articles');
   document.querySelector('.more-reading').hidden=Object.keys(articleDetails).length<2;
