@@ -16,3 +16,8 @@
 
 /* Imagen editorial en el punto de lectura aprobado. */
 .article-body .article-photo-inline{margin:32px 0 38px}.article-body .article-photo-inline img{width:100%;height:auto;object-fit:contain;filter:none}.article-body .article-photo-inline figcaption{font-size:12px;line-height:1.6;text-transform:none;letter-spacing:0}.reading-layout:has(.margin-note[hidden]){display:block;max-width:660px}.margin-note[hidden]{display:none}
+
+/* Nota editorial separada del cierre del artículo. */
+.article-body .editorial-note{border-top:1px solid var(--line);margin:46px 0 30px;padding:24px 0 0;color:var(--muted)}
+.article-body .editorial-note h2{font:700 12px/1.5 'Courier New',monospace;letter-spacing:1px;color:var(--orange);margin:0 0 14px}
+.article-body .editorial-note p{font:17px/1.65 Georgia,serif;margin:0}

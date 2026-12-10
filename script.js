@@ -60,8 +60,12 @@ const articleDetails = {
     "imageWidth": 1344,
     "imageHeight": 756,
     "imageAfterParagraph": 1,
-    "authorNoteAfterParagraph": 11,
-    "authorNote": "* Nota del autor: para quien todavía no haya visto Nueve reinas, como yo hasta el sábado, de ahí vienen el título y el guiño a Darín."
+    "editorialNote": {
+      "heading": "✳ NOTA DE LA REDACCIÓN",
+      "before": "Para quien todavía no haya visto ",
+      "work": "Nueve reinas",
+      "after": ", como esta redacción hasta el sábado pasado, de ahí vienen el título y el guiño a Darín."
+    }
   }
 };
 function articleUrl(key){
@@ -118,6 +122,14 @@ function renderArticle(){
     if(Number.isInteger(details.authorNoteAfterParagraph)){
       body.querySelectorAll(':scope > p:not(.author-note)')[details.authorNoteAfterParagraph]?.after(note);
     }
+  }
+  if(details.editorialNote){
+    const data=details.editorialNote;
+    const note=document.createElement('aside');note.className='editorial-note';
+    note.setAttribute('aria-label','Nota de la redacción');
+    const heading=document.createElement('h2');heading.textContent=data.heading;
+    const text=document.createElement('p'),work=document.createElement('em');work.textContent=data.work;
+    text.append(data.before,work,data.after);note.append(heading,text);body.append(note);
   }
   const related=document.querySelector('#related-articles');
   document.querySelector('.more-reading').hidden=Object.keys(articleDetails).length<2;
