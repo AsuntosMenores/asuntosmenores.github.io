@@ -16,7 +16,7 @@ const articles = {
   },
   "faltan-putas-o-financieros": {
     "category": "VIDA COTIDIANA",
-    "title": "Pero entonces… ¿faltan putas o financieros?",
+    "title": "Pero entonces… ¿faltan putos o financieros?",
     "body": [
       "Me he fijado en un sándwich del que nunca me había sentido tan orgulloso de ser el agua con gas.",
       "Hay conversaciones de trabajo que empiezan hablando de un puesto y acaban poniendo precio a las tardes. Uno dice hasta aquí; otro pregunta cuánto más. Yo, de momento, estoy mirando la carta.",
