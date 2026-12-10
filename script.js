@@ -13,6 +13,23 @@ const articles = {
       "Si todavía quedan planes por llegar, quizá no sea necesario aceptar cada uno como si fuese el último. Se puede gastar en lo que apetece y dejar pasar lo que no, incluso cuando venga acompañado de un «venga, que nunca te apuntas». También se puede guardar dinero para esos planes de ser un poco menos semisuficiente, sin sentir que la vida está ocurriendo en otra parte.",
       "Al final, ir tranquilo y haber elegido también forman parte del placer. Que invite el próximo sueldo, si le toca. Pero que al menos pueda elegir la mesa."
     ]
+  },
+  "faltan-putas-o-financieros": {
+    "category": "VIDA COTIDIANA",
+    "title": "Pero entonces… ¿faltan putas o financieros?",
+    "body": [
+      "Me he fijado en un sándwich del que nunca me había sentido tan orgulloso de ser el agua con gas.",
+      "Hay conversaciones de trabajo que empiezan hablando de un puesto y acaban poniendo precio a las tardes. Uno dice hasta aquí; otro pregunta cuánto más. Yo, de momento, estoy mirando la carta.",
+      "El pan de abajo, con mostaza, lo conforma un hombre que conocí en el trabajo. Le decía a otro: «Ya, pero por lo menos no me llevo problemas a casa». Yo, por mera curiosidad, rebusqué en mis bolsillos. A falta de encontrar uno, encontré una pelusa y un ticket del M ca ona. Mercadona, antes de que se borraran la mitad de las letras.",
+      "Me quedé pensando en ese «por lo menos». Tiene algo de balance de daños. No sé qué había antes en la conversación, pero con aquello parecía darse por compensado. Los problemas se quedaban en la oficina. Faltaba saber si esperaban allí hasta el lunes o si alguien tenía que darles de comer el fin de semana.",
+      "Será que, en algún punto de la vida profesional, asumimos que el siguiente escalón viene con actividades extraescolares. Más responsabilidad, más disponibilidad y alguna llamada que empieza pidiendo perdón por las horas, lo cual tampoco impide que continúe. Uno va mirando hacia arriba y calculando qué le puede caer. Espero no acabar mirando al futuro con paraguas.",
+      "¿Y qué le pasa al otro pan? Que siempre quiere subir más. Le cogió el coche a Toretto y acabaron en el espacio. Al principio parecía que bastaba con un puesto mejor. Luego había otro, un poco más arriba. A estas alturas ya no sé si quiere llegar a algún sitio o si le da apuro poner el intermitente.",
+      "¿Doce horas de corrillo? Se hacen. Con oficina, reuniones y ese rato de quedarse porque todavía queda gente. Después habrá que encontrar un hueco para contar en casa lo mucho que se está trabajando.",
+      "Entiendo la ambición. La vaca flaca llegará y conviene que nos pille con algo en la nevera. Pero, por ir adelantando, tampoco hace falta comerse la vaca entera.",
+      "Yo probaría con un 50 % de trabajo. Aunque, si Darín me preguntara por cuánto vendería la otra mitad, tendría que pensármelo*. Que uno mire la etiqueta de su vida y todavía encuentre algo de carne. El resto, esos ingredientes bio-eco-friendly de amigos, familia y el de seguridad, que es capaz de preguntarme por el Barça incluso cuando gana. Cosas que luego cuesta colocar en el calendario, con lo fácil que ha sido meter otra reunión.",
+      "Aunque también tiene su comodidad ser el agua con gas. Mirar los dos panes, poner cara de tenerlo bastante claro y no tener que explicar demasiado hacia dónde va uno.",
+      "De momento sigo rebuscando en los bolsillos. Al ticket todavía se le distingue el total."
+    ]
   }
 };
 const articleDetails = {
@@ -27,6 +44,20 @@ const articleDetails = {
     "imageCaption": "El mes que viene aún no lo sabe.",
     "imageWidth": 1264,
     "imageHeight": 843
+  },
+  "faltan-putas-o-financieros": {
+    "number": "001",
+    "date": "2026-12-10",
+    "label": "10 DIC 2026",
+    "dek": "Entre quienes dejan los problemas en la oficina y quienes acabarían fichando en el espacio, uno intenta reservar media vida sin haber preguntado todavía cuánto pagan.",
+    "note": "",
+    "image": "assets/faltan-putas-o-financieros.png",
+    "imageAlt": "Un sándwich, un vaso de agua con gas y un ticket sobre una mesa de oficina. Al fondo, varias personas trabajan mientras anochece y llueve sobre la ciudad.",
+    "imageCaption": "Afuera también hay asuntos pendientes.",
+    "imageWidth": 1344,
+    "imageHeight": 756,
+    "imageAfterParagraph": 1,
+    "authorNote": "* Nota del autor: para quien todavía no haya visto Nueve reinas, como yo hasta el sábado, de ahí vienen el título y el guiño a Darín."
   }
 };
 function articleUrl(key){
@@ -66,9 +97,10 @@ function renderArticle(){
   document.querySelector('.margin-note').hidden=!details.note;
   document.querySelector('#article-photo').hidden=true;
   const body=document.querySelector('#article-body');
+  body.replaceChildren();
   article.body.forEach((text,index)=>{
     const p=document.createElement('p');p.textContent=text;body.append(p);
-    if(index===0&&details.image){
+    if(index===(details.imageAfterParagraph??0)&&details.image){
       const figure=document.createElement('figure');figure.className='article-photo article-photo-inline';
       const image=document.createElement('img');image.src=details.image;image.alt=details.imageAlt;
       image.width=details.imageWidth;image.height=details.imageHeight;image.style.filter='none';
@@ -76,6 +108,10 @@ function renderArticle(){
       figure.append(image,caption);body.append(figure);
     }
   });
+  if(details.authorNote){
+    const note=document.createElement('p'),em=document.createElement('em');
+    em.textContent=details.authorNote;note.className='author-note';note.append(em);body.append(note);
+  }
   const related=document.querySelector('#related-articles');
   document.querySelector('.more-reading').hidden=Object.keys(articleDetails).length<2;
   Object.keys(articleDetails).filter(id=>id!==key).slice(0,2).forEach(id=>{
@@ -93,4 +129,5 @@ document.querySelectorAll('[data-asunto]').forEach(label=>{
   const details=articleDetails[label.dataset.asunto];
   if(details) label.textContent='ASUNTO '+details.number;
 });
+
 
