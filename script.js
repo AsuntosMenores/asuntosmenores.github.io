@@ -33,6 +33,34 @@ const articles = {
       "Aunque también tiene su comodidad ser el agua con gas. Mirar los dos panes, poner cara de tenerlo bastante claro y no tener que explicar demasiado hacia dónde va uno.",
       "De momento sigo rebuscando en los bolsillos. Al ticket todavía se le distingue el total."
     ]
+  },
+  "al-final-no-se-estrello-el-avion": {
+    "category": "VIDA COTIDIANA",
+    "title": "Al final no se estrelló el avión",
+    "body": [
+      "Austin Butler dice que la vergüenza es una emoción poco explorada. Que salgamos ahí fuera y hagamos el ridículo. Dicho por Austin Butler, uno se anima. Luego hay que salir con la cara que tiene.",
+      "¿Y si de verdad hubiera algo que explorar?",
+      "La meditación propone un viaje parecido. Siéntese caballero y disfrute. Cierre los ojos, respire. Se olvidan de avisar de que en el asiento 31B va Nicolas Cage, con cinco vodkas y ganas de anunciarnos por megafonía el final del viaje.",
+      "Al principio parece sencillo. Son cinco minutos. Uno ha perdido más tiempo eligiendo qué ponerse para bajar a comprar huevos. Sentarse y no hacer nada debería entrar dentro de sus competencias.",
+      "Pero empiezan los picores en las piernas. El repaso de los quehaceres. ¿Cerré el coche? Y, de pronto: ¡MIERDA! Quería que la besase. No sé si con los dos niños y su marido le seguirá apeteciendo, pero el cerebro considera que este es un buen momento para revisar el asunto.",
+      "Uno había venido a respirar.",
+      "También aparece algo del trabajo. Un correo sin contestar, la respuesta que habría que haber dado, una conversación que probablemente el otro ya ha olvidado. En cinco minutos hay que atender bastantes cosas para no estar haciendo nada.",
+      "La voz de la meditación dice que dejemos pasar los pensamientos. Nicolas lleva un rato pulsando el botón para llamar a la azafata.",
+      "Dan ganas de abrir un ojo. Por comprobar cuánto queda. No para irse, claro. Solo por tener información. Aunque, si ya han pasado cuatro minutos y medio, tampoco vamos a ponernos estrictos con los treinta segundos restantes.",
+      "Después empieza la calma. O algo que se le parece. Ya no hay mucho más: una tripa hinchada y una respiración demasiado pronunciada. Tampoco hacía falta demostrar tanto que seguimos vivos.",
+      "Los asuntos continúan pendientes, pero ahora mismo no parece necesario resolver lo del coche, lo del correo y lo del matrimonio ajeno.",
+      "Suena el bong. Final del viaje. Difícil despertar a Nicolas ahora.",
+      "Han pasado cinco minutos. El avión sigue entero.",
+      "No sé si aguantaría tanto pasando vergüenza. Hay silencios incómodos en los que uno ya está buscando las salidas de emergencia antes de que al otro le haya dado tiempo a contestar.",
+      "Basta con saludar a alguien que estaba saludando al de detrás. La mano se queda arriba un instante y enseguida hay que encontrarle una ocupación. Rascarse la cabeza, arreglarse el pelo. Se ve que hoy había bastante mantenimiento pendiente de cuello para arriba.",
+      "También está el chiste que necesita una segunda explicación. Cuando uno empieza con «no, lo digo porque…», todavía cree que puede salvarlo. Los demás ya han vuelto a la conversación anterior.",
+      "De ese viaje solemos contar el principio: las risas, el calor en la cara, la frase que habría quedado bastante mejor dentro de la cabeza. Después nos vamos. O cambiamos de tema. O decidimos que tampoco nos interesaba tanto.",
+      "El caso es que a veces ni siquiera hace falta llegar a pasar vergüenza. Basta con imaginarse haciéndolo. Uno ensaya la frase, la escucha con su propia voz y la retira antes de que nadie pueda opinar. Luego vuelve a casa con la tranquilidad de que no ha ocurrido nada. Eso, desde luego, ha salido según lo previsto.",
+      "Me gustaría saber si, quedándose un rato más, llega un momento en que uno deja de vigilar dónde pone las manos. También puede que la cosa siga siendo incómoda y Austin Butler tenga que hacerse cargo.",
+      "En la meditación no hubo ninguna revelación. Sonó un cuenco y había que poner una lavadora. Pero durante un rato pareció que iba a pasar de todo y al final apenas hubo que levantarse de la silla.",
+      "Voy a preguntarle al que se viste de Buzz Lightyear en la Puerta del Sol.",
+      "Primero tengo que atreverme a interrumpirle."
+    ]
   }
 };
 const articleDetails = {
@@ -66,6 +94,19 @@ const articleDetails = {
       "work": "Nueve reinas",
       "after": ", como esta redacción hasta el sábado pasado, de ahí vienen el título y el guiño a Darín."
     }
+  },
+  "al-final-no-se-estrello-el-avion": {
+    "number": "002",
+    "date": "2026-12-12",
+    "label": "12 DIC 2026",
+    "dek": "Cinco minutos de meditación, Nicolas Cage con acceso a la megafonía y una duda pendiente: qué pasa con la vergüenza cuando uno no sale corriendo.",
+    "note": "",
+    "image": "assets/al-final-no-se-estrello-el-avion.png",
+    "imageAlt": "Cabina de un avión comercial con pasajeros leyendo periódicos, descansando o mirando por las ventanillas; en una fila intermedia, un hombre sostiene un vaso.",
+    "imageCaption": "Por fuera, no estaba pasando nada.",
+    "imageWidth": 1344,
+    "imageHeight": 768,
+    "imageAfterParagraph": 5
   }
 };
 function articleUrl(key){
