@@ -4,19 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f2efe5">
-  <link rel="icon" href="favicon.ico?v=1" sizes="16x16 32x32 48x48">
-  <link rel="icon" type="image/png" href="favicon-32.png?v=1" sizes="32x32">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=1" sizes="180x180">
+  <link rel="icon" href="favicon.ico?v=2" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" href="favicon-32.png?v=2" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
   <meta name="apple-mobile-web-app-title" content="Asuntos Menores">
   <meta name="description" content="El archivo de ASUNTOS MENORES: objetos, costumbres y observaciones, debidamente ordenados para cuando tengas un rato.">
   <title>Archivo de asuntos — ASUNTOS MENORES</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="lectura.css?v=20261210-nota5">
-  <link rel="stylesheet" href="archivo.css">
-  <link rel="stylesheet" href="costa.css">
-  <link rel="stylesheet" href="cartel.css?v=20261208-mobile1">
-  <script src="script.js?v=20261212-asunto002" defer></script>
-  <script src="archivo.js?v=20261209-analytics1" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261216-02">
+  <link rel="stylesheet" href="lectura.css?v=20261216-02">
+  <link rel="stylesheet" href="archivo.css?v=20261216-02">
+  <link rel="stylesheet" href="costa.css?v=20261216-02">
+  <link rel="stylesheet" href="cartel.css?v=20261216-02">
+  <script src="script.js?v=20261216-02" defer></script>
+  <script src="archivo.js?v=20261216-02" defer></script>
+<link rel="stylesheet" href="revista.css?v=20261216-02">
 </head>
 <body class="archive-page">
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -38,15 +40,16 @@
           <div class="sort-field"><label for="archive-sort">Orden del archivo</label><div class="sort-select"><select id="archive-sort"><option value="newest">Lo más reciente primero</option><option value="oldest">Lo más antiguo primero</option></select></div></div>
         </div>
         <div class="archive-filters" role="group" aria-label="Filtrar por tema"><button type="button" data-category="all" aria-pressed="true">Todos los asuntos</button><button type="button" data-category="VIDA COTIDIANA" aria-pressed="false">Vida cotidiana</button><button type="button" data-category="OBJETOS" aria-pressed="false">Objetos</button><button type="button" data-category="COSTUMBRES" aria-pressed="false">Costumbres</button><button type="button" data-category="OBSERVACIONES" aria-pressed="false">Observaciones</button></div>
-        <div class="archive-resultline"><p id="archive-status" role="status" aria-live="polite" aria-atomic="true"></p><button id="archive-reset" type="button" hidden>Quitar filtros</button></div>
+        <div class="archive-resultline"><p id="archive-status" role="status" aria-live="polite" aria-atomic="true"></p><button id="archive-reset" type="button" hidden>Ver todo el archivo</button></div>
         <div id="archive-results"></div>
-        <div class="archive-empty" id="archive-empty" hidden><span aria-hidden="true">✳</span><h2>De este asunto no consta nada.</h2><p>Prueba con otras palabras o quita los filtros.<br>El archivo es pequeño. La vida, por suerte, no.</p></div>
+        <div class="archive-empty" id="archive-empty" hidden><span aria-hidden="true">✳</span><h2>De este asunto no consta nada.</h2><p>Puede que sea demasiado importante para nosotros.</p></div>
         <noscript><p>Activa JavaScript para consultar y filtrar los artículos.</p></noscript>
       </section>
       <div class="archive-colophon"><span>NOTA DEL ARCHIVERO</span><p>Ordenados por fecha. Las dudas no han aceptado otro criterio.</p><span aria-hidden="true">✳</span></div>
     </main>
     <footer><a class="footer-brand" href="./">ASUNTOS MENORES.</a><span>HECHO SIN PRISA. LEÍDO CUANDO SE PUEDA.</span><span class="demo">EST. 2026</span></footer>
   </div>
+  
   <!-- Cloudflare Web Analytics -->
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"e8fb32e138244d23afdbcc3c76d38442"}'></script>
   <!-- End Cloudflare Web Analytics -->

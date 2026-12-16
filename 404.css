@@ -1,0 +1,15 @@
+.extravio{max-width:980px;margin:clamp(38px,6vh,82px) auto clamp(48px,8vh,100px)}
+.expediente{display:flex;align-items:center;gap:15px}
+.expediente::after{content:"";height:3px;width:62px;background:var(--sunset)}
+.extravio h1{font:400 clamp(38px,7vw,92px)/1.1 var(--titular);letter-spacing:0;text-transform:uppercase;max-width:none;text-wrap:balance;margin:24px 0 30px}
+.extravio h1 span{color:var(--sunset)}
+.extravio p{font:clamp(19px,1.7vw,23px)/1.48 Georgia,serif;max-width:660px;margin:0 0 .65em;text-wrap:pretty}
+.salidas{display:flex;gap:16px 30px;flex-wrap:wrap;align-items:center;margin:32px 0}
+.salidas a{display:inline-block;margin:0;font:700 14px/1.35 Arial,sans-serif}
+.salidas a+a{padding:10px 0 6px;border-bottom:1px solid var(--orange)}
+.salidas a+a:hover{color:var(--orange)}
+.extravio .disculpas{font-size:16px;color:var(--muted)}
+@media(max-width:760px){
+ .extravio h1{font-size:min(10.3vw,64px);margin:19px 0 23px}
+ .salidas{margin:24px 0;gap:12px 20px}
+}
